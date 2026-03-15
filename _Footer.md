@@ -1,8 +1,0 @@
-## nothing - [[Home]]
-- [[Team Information]]
-- [[O.ED Worksheet]]
-- [[Concept Generation]]
-- [[Gathering Pertinent Information]]
-  - [[Gathering Pertinent Information/P1]]
-  - [[Gathering Pertinent Information/P2]]
-  - [[Gathering Pertinent Information/P3]]
