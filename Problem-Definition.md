@@ -1,4 +1,3 @@
-# 1. Problem Definition
 
 ## Need statement: Sorting and Counting machine
 
