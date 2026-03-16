@@ -1,4 +1,4 @@
-## Task 2 - Write Pugh chart for the 4 alternative designs
+## 5.2- Write Pugh chart for the 4 alternative designs
 
 | Design Objectives | Weights | Conveyor Belt Sorting Machine | Rotary Disc Sorting Machine | Vibrating Tray Size Sorting Machine | Sliding Plate Sorting Machine |
 |-------------------|--------|-------------------------------|------------------------------|--------------------------------------|--------------------------------|
