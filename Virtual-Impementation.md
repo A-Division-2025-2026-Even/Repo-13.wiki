@@ -141,6 +141,6 @@
 | Hopper (Material Inlet Funnel)   | 1        | 200              | 200            |
 | Fasteners (Nuts, Bolts, Screws)  | 1 set    | 100              | 100            |
 
-## Total Cost
+ Total Cost
 
 **₹1610**
