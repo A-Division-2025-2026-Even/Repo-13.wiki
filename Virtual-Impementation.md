@@ -126,21 +126,4 @@
 <img width="461" height="1024" alt="WhatsApp Image 2026-04-28 at 2 39 31 PM" src="https://github.com/user-attachments/assets/84cc8089-c1d6-4b7e-bbbd-0b662d591804" />
 
 
-## 6.5 Bill of Materials
-
-***
-| Part Name                         | Quantity | Cost per Part (₹) | Total Cost (₹) |
-|----------------------------------|----------|------------------|----------------|
-| Base Board (Wood/Plywood)        | 1        | 300              | 300            |
-| Vertical Support Rods (Metal)    | 2        | 150              | 300            |
-| Rotating Circular Plate          | 1        | 250              | 250            |
-| Shaft / Axle                     | 1        | 100              | 100            |
-| Linkage Rods (Connecting Rods)   | 2        | 80               | 160            |
-| Connecting Brackets / Joints     | 2        | 50               | 100            |
-| Output Tray (End platform)       | 1        | 100              | 100            |
-| Hopper (Material Inlet Funnel)   | 1        | 200              | 200            |
-| Fasteners (Nuts, Bolts, Screws)  | 1 set    | 100              | 100            |
-
- Total Cost
-
-**₹1610**
+ 
