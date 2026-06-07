@@ -56,6 +56,10 @@
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/0263aa7c-63aa-4dba-afa7-fbe4fe028963" 
 />
 
+****Model****
+
+***
+<img width="582" height="353" alt="Screenshot 2026-06-07 230825" src="https://github.com/user-attachments/assets/20c681b6-770f-4c56-a58e-b1311c247b57" />
 
 
 ## 6.2 3D Modelling
